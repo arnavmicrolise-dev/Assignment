@@ -1,7 +1,7 @@
 ﻿
 namespace PrinciplesDemo
 {
-    // 1) KISS – Leap Year checker
+    // 1) KISS – Leap Year checker  Pushing
     //Keep logic simple and straightforward.
     public static class LeapYearChecker
     {
